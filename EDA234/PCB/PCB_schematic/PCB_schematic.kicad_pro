@@ -89,7 +89,7 @@
         "malformed_courtyard": "error",
         "microvia_drill_out_of_range": "error",
         "mirrored_text_on_front_layer": "warning",
-        "missing_courtyard": "ignore",
+        "missing_courtyard": "warning",
         "missing_footprint": "warning",
         "missing_tuning_profile": "warning",
         "net_conflict": "warning",
@@ -111,7 +111,7 @@
         "too_many_vias": "error",
         "track_angle": "error",
         "track_dangling": "warning",
-        "track_not_centered_on_via": "ignore",
+        "track_not_centered_on_via": "warning",
         "track_on_post_machined_layer": "error",
         "track_segment_length": "error",
         "track_width": "error",
@@ -632,7 +632,7 @@
         "uuid": "774b769c-4ad7-4900-84e4-470ee02d2fb5"
       }
     ],
-    "used_designators": "J2-3,Rp(pull\\-up)1,Rr(pull\\-up)1,Rp1,R_ENB1,R_ENA1,Cr1,Cd1,polarity_protection1,C_ENB1,C_ENA1,C_Boot1,Cp1,#PWR11,#PWR14-15,R1-2,R4",
+    "used_designators": "",
     "variants": []
   },
   "sheets": [
