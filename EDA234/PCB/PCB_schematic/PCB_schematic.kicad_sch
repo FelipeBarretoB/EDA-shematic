@@ -4328,7 +4328,7 @@
 		)
 		(uuid "0873feaa-1065-43b9-b262-a5eaa14bfa3e")
 	)
-	(label "3.3 V"
+	(label "3.3 V (amp)"
 		(at 41.91 113.03 0)
 		(effects
 			(font
@@ -4348,7 +4348,7 @@
 		)
 		(uuid "48809ed4-b94d-4241-ada0-ac2dbdf22da8")
 	)
-	(label "3.3 V"
+	(label "3.3 V (fault)"
 		(at 129.54 147.32 0)
 		(effects
 			(font
@@ -8190,7 +8190,7 @@
 				(justify left top)
 			)
 		)
-		(property "Value" "TSC200IST"
+		(property "Value" "TSC200IDT"
 			(at 81.28 116.84 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8200,7 +8200,7 @@
 				)
 			)
 		)
-		(property "Footprint" "EDA234_footprints:Amp_SOP65P490X110-8N"
+		(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
 			(at 108.204 162.052 0)
 			(hide yes)
 			(show_name no)
@@ -8757,7 +8757,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "c72e0960-4fc4-4dca-8f13-7f76cf9607e2")
 		(property "Reference" "#PWR018"
 			(at 88.9 153.67 0)
@@ -8770,14 +8769,15 @@
 				)
 			)
 		)
-		(property "Value" "+3.3V"
-			(at 88.9 162.56 0)
+		(property "Value" "+3.3V (reset)"
+			(at 88.9 157.48 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
 		(property "Footprint" ""
