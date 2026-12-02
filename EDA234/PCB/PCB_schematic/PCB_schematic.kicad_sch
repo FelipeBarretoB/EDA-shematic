@@ -2879,12 +2879,6 @@
 		(uuid "6da89f73-d7b8-4fc8-b283-8ef2da9f6e60")
 	)
 	(junction
-		(at 87.63 31.75)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "7f74e9f9-a627-4a98-bce3-0a2963080eee")
-	)
-	(junction
 		(at 109.22 31.75)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2895,12 +2889,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "8a8ae2c5-d5ca-4eaf-af8d-e2d8cc4015de")
-	)
-	(junction
-		(at 101.6 31.75)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "8abfaba6-47c7-472d-bc7a-6afc806f037c")
 	)
 	(junction
 		(at 227.33 115.57)
@@ -2987,6 +2975,12 @@
 		(uuid "edd4e33b-d611-42aa-8b17-bb2ff5d7870d")
 	)
 	(junction
+		(at 101.6 31.75)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ef3fe27e-5bc9-43f2-976b-c25642ecb928")
+	)
+	(junction
 		(at 119.38 152.4)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3057,16 +3051,6 @@
 			(type default)
 		)
 		(uuid "0ad5d567-ff25-4c6f-9fec-15a712f487f5")
-	)
-	(wire
-		(pts
-			(xy 87.63 34.29) (xy 87.63 31.75)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0d32e7a3-6e96-4590-9ad5-d5ba3fe4708b")
 	)
 	(wire
 		(pts
@@ -3157,6 +3141,16 @@
 			(type default)
 		)
 		(uuid "18fa0d9b-15cf-4692-99a0-140d98a7f9f5")
+	)
+	(wire
+		(pts
+			(xy 80.01 31.75) (xy 86.36 31.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1a60fd81-bfcf-4035-be22-599f085c3dbd")
 	)
 	(wire
 		(pts
@@ -3380,16 +3374,6 @@
 	)
 	(wire
 		(pts
-			(xy 87.63 41.91) (xy 87.63 44.45)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4c789353-38b0-48aa-bfa2-074e08d1b602")
-	)
-	(wire
-		(pts
 			(xy 199.39 62.23) (xy 203.2 62.23)
 		)
 		(stroke
@@ -3417,6 +3401,16 @@
 			(type default)
 		)
 		(uuid "54877809-5070-4a15-841c-7f4eeaefe7d6")
+	)
+	(wire
+		(pts
+			(xy 93.98 31.75) (xy 101.6 31.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "557067d0-7ba9-4524-97c7-3079ac54a68e")
 	)
 	(wire
 		(pts
@@ -3680,16 +3674,6 @@
 	)
 	(wire
 		(pts
-			(xy 80.01 31.75) (xy 87.63 31.75)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9410f935-e1b0-45e0-8898-180bf515b256")
-	)
-	(wire
-		(pts
 			(xy 109.22 41.91) (xy 109.22 43.18)
 		)
 		(stroke
@@ -3817,16 +3801,6 @@
 			(type default)
 		)
 		(uuid "a3be39d1-030f-440f-aded-080b03a01ace")
-	)
-	(wire
-		(pts
-			(xy 87.63 31.75) (xy 101.6 31.75)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a3c2ef81-5654-4922-9238-6b2b0d4ead23")
 	)
 	(wire
 		(pts
@@ -5545,8 +5519,8 @@
 	)
 	(symbol
 		(lib_id "Device:D_Schottky")
-		(at 87.63 38.1 270)
-		(mirror x)
+		(at 90.17 31.75 0)
+		(mirror y)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5556,7 +5530,7 @@
 		(dnp no)
 		(uuid "3a2b8e57-7f53-4011-8fc8-820d1289bdfa")
 		(property "Reference" "polarity_protection1"
-			(at 85.09 36.576 90)
+			(at 88.646 34.29 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5567,7 +5541,7 @@
 			)
 		)
 		(property "Value" "D_Schottky"
-			(at 84.836 39.37 90)
+			(at 91.44 34.544 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5578,7 +5552,7 @@
 			)
 		)
 		(property "Footprint" "Diode_THT:D_DO-201AD_P15.24mm_Horizontal"
-			(at 87.63 38.1 0)
+			(at 90.17 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5589,7 +5563,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 87.63 38.1 0)
+			(at 90.17 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5600,7 +5574,7 @@
 			)
 		)
 		(property "Description" "Schottky diode"
-			(at 87.63 38.1 0)
+			(at 90.17 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9666,83 +9640,6 @@
 			(project "PCB_schematic"
 				(path "/774b769c-4ad7-4900-84e4-470ee02d2fb5"
 					(reference "#FLG01")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 87.63 44.45 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "f57d5a65-a3d9-45d9-9d7d-55990e4c24a6")
-		(property "Reference" "#PWR015"
-			(at 87.63 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 87.63 48.768 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 87.63 44.45 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 87.63 44.45 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 87.63 44.45 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "c20aa25a-29d2-4a4e-8609-039a4db6a21e")
-		)
-		(instances
-			(project "PCB_schematic"
-				(path "/774b769c-4ad7-4900-84e4-470ee02d2fb5"
-					(reference "#PWR015")
 					(unit 1)
 				)
 			)
